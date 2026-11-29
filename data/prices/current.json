@@ -1,10 +1,94 @@
 {
- "collected_at": "2026-11-28T16:25:25.538071+00:00",
+ "collected_at": "2026-11-29T16:22:40.516547+00:00",
  "markets": {
-  "uk": 8
+  "uk": 11
  },
  "prices": {
   "uk": {
+   "10370": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 44.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-11-29T14:54:29.880077+00:00",
+      "set_number": "10370",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/poinsettia-10370"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 44.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-11-29T14:54:29.880479+00:00",
+      "set_number": "10370",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/poinsettia-10370"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 44.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-11-29T14:54:29.880077+00:00",
+     "set_number": "10370",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/poinsettia-10370"
+    },
+    "retailer_count": 1
+   },
+   "21060": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 139.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-11-29T14:54:29.895604+00:00",
+      "set_number": "21060",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/himeji-castle-21060"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 139.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-11-29T14:54:29.896014+00:00",
+      "set_number": "21060",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/himeji-castle-21060"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 139.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-11-29T14:54:29.895604+00:00",
+     "set_number": "21060",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/himeji-castle-21060"
+    },
+    "retailer_count": 1
+   },
    "31169": {
     "all": [
      {
@@ -14,7 +98,7 @@
       "price": 24.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.527372+00:00",
+      "seen_at": "2026-11-29T14:54:29.887067+00:00",
       "set_number": "31169",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -26,7 +110,7 @@
       "price": 24.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.527712+00:00",
+      "seen_at": "2026-11-29T14:54:29.887464+00:00",
       "set_number": "31169",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -40,7 +124,7 @@
      "price": 24.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-28T14:55:54.527372+00:00",
+     "seen_at": "2026-11-29T14:54:29.887067+00:00",
      "set_number": "31169",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -56,7 +140,7 @@
       "price": 8.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.522404+00:00",
+      "seen_at": "2026-11-29T14:54:29.879169+00:00",
       "set_number": "40468",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
@@ -68,7 +152,7 @@
       "price": 8.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.522755+00:00",
+      "seen_at": "2026-11-29T14:54:29.879592+00:00",
       "set_number": "40468",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
@@ -82,7 +166,7 @@
      "price": 8.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-28T14:55:54.522404+00:00",
+     "seen_at": "2026-11-29T14:54:29.879169+00:00",
      "set_number": "40468",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
@@ -98,7 +182,7 @@
       "price": 49.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.523839+00:00",
+      "seen_at": "2026-11-29T14:54:29.881822+00:00",
       "set_number": "43217",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/up-house-43217"
@@ -110,7 +194,7 @@
       "price": 49.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.524169+00:00",
+      "seen_at": "2026-11-29T14:54:29.882225+00:00",
       "set_number": "43217",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/up-house-43217"
@@ -124,7 +208,7 @@
      "price": 49.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-28T14:55:54.523839+00:00",
+     "seen_at": "2026-11-29T14:54:29.881822+00:00",
      "set_number": "43217",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/up-house-43217"
@@ -140,7 +224,7 @@
       "price": 17.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.535015+00:00",
+      "seen_at": "2026-11-29T14:54:29.893045+00:00",
       "set_number": "60447",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/off-road-4x4-mountain-truck-60447"
@@ -152,7 +236,7 @@
       "price": 17.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.535339+00:00",
+      "seen_at": "2026-11-29T14:54:29.893443+00:00",
       "set_number": "60447",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/off-road-4x4-mountain-truck-60447"
@@ -166,7 +250,7 @@
      "price": 17.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-28T14:55:54.535015+00:00",
+     "seen_at": "2026-11-29T14:54:29.893045+00:00",
      "set_number": "60447",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/off-road-4x4-mountain-truck-60447"
@@ -182,7 +266,7 @@
       "price": 34.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.534308+00:00",
+      "seen_at": "2026-11-29T14:54:29.892165+00:00",
       "set_number": "60495",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/recycling-truck-60495"
@@ -194,7 +278,7 @@
       "price": 34.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.534641+00:00",
+      "seen_at": "2026-11-29T14:54:29.892559+00:00",
       "set_number": "60495",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/recycling-truck-60495"
@@ -208,7 +292,7 @@
      "price": 34.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-28T14:55:54.534308+00:00",
+     "seen_at": "2026-11-29T14:54:29.892165+00:00",
      "set_number": "60495",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/recycling-truck-60495"
@@ -224,7 +308,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.530852+00:00",
+      "seen_at": "2026-11-29T14:54:29.890409+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -236,7 +320,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.531178+00:00",
+      "seen_at": "2026-11-29T14:54:29.890837+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -250,10 +334,52 @@
      "price": 59.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-28T14:55:54.530852+00:00",
+     "seen_at": "2026-11-29T14:54:29.890409+00:00",
      "set_number": "75415",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
+    },
+    "retailer_count": 1
+   },
+   "75430": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 109.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-11-29T14:54:29.893920+00:00",
+      "set_number": "75430",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/wicket-the-ewok-75430"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 109.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-11-29T14:54:29.894316+00:00",
+      "set_number": "75430",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/wicket-the-ewok-75430"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 109.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-11-29T14:54:29.893920+00:00",
+     "set_number": "75430",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/wicket-the-ewok-75430"
     },
     "retailer_count": 1
    },
@@ -266,7 +392,7 @@
       "price": 12.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.533604+00:00",
+      "seen_at": "2026-11-29T14:54:29.891294+00:00",
       "set_number": "76307",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/iron-man-mech-vs-ultron-76307"
@@ -278,7 +404,7 @@
       "price": 12.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.533929+00:00",
+      "seen_at": "2026-11-29T14:54:29.891701+00:00",
       "set_number": "76307",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/iron-man-mech-vs-ultron-76307"
@@ -292,7 +418,7 @@
      "price": 12.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-28T14:55:54.533604+00:00",
+     "seen_at": "2026-11-29T14:54:29.891294+00:00",
      "set_number": "76307",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/iron-man-mech-vs-ultron-76307"
@@ -308,7 +434,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.525238+00:00",
+      "seen_at": "2026-11-29T14:54:29.884491+00:00",
       "set_number": "77243",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
@@ -320,7 +446,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-28T14:55:54.525573+00:00",
+      "seen_at": "2026-11-29T14:54:29.884906+00:00",
       "set_number": "77243",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
@@ -334,7 +460,7 @@
      "price": 22.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-28T14:55:54.525238+00:00",
+     "seen_at": "2026-11-29T14:54:29.884491+00:00",
      "set_number": "77243",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
