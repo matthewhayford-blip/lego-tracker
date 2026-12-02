@@ -1,7 +1,7 @@
 {
- "collected_at": "2026-11-30T19:35:27.944944+00:00",
+ "collected_at": "2026-12-02T02:25:19.230843+00:00",
  "markets": {
-  "uk": 8
+  "uk": 10
  },
  "prices": {
   "uk": {
@@ -14,7 +14,7 @@
       "price": 44.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.128406+00:00",
+      "seen_at": "2026-12-02T00:56:49.880304+00:00",
       "set_number": "10370",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/poinsettia-10370"
@@ -26,7 +26,7 @@
       "price": 44.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.128857+00:00",
+      "seen_at": "2026-12-02T00:56:49.880629+00:00",
       "set_number": "10370",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/poinsettia-10370"
@@ -40,10 +40,52 @@
      "price": 44.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-30T18:06:01.128406+00:00",
+     "seen_at": "2026-12-02T00:56:49.880304+00:00",
      "set_number": "10370",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/poinsettia-10370"
+    },
+    "retailer_count": 1
+   },
+   "11202": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 24.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-02T00:56:49.889118+00:00",
+      "set_number": "11202",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/blueys-beach-family-car-trip-11202"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 24.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-02T00:56:49.889380+00:00",
+      "set_number": "11202",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/blueys-beach-family-car-trip-11202"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 24.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-12-02T00:56:49.889118+00:00",
+     "set_number": "11202",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/blueys-beach-family-car-trip-11202"
     },
     "retailer_count": 1
    },
@@ -56,7 +98,7 @@
       "price": 24.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.132729+00:00",
+      "seen_at": "2026-12-02T00:56:49.883136+00:00",
       "set_number": "31169",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -68,7 +110,7 @@
       "price": 24.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.133133+00:00",
+      "seen_at": "2026-12-02T00:56:49.883405+00:00",
       "set_number": "31169",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -82,38 +124,38 @@
      "price": 24.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-30T18:06:01.132729+00:00",
+     "seen_at": "2026-12-02T00:56:49.883136+00:00",
      "set_number": "31169",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
     },
     "retailer_count": 1
    },
-   "40468": {
+   "40797": {
     "all": [
      {
       "currency": "GBP",
       "in_stock": true,
       "market": "uk",
-      "price": 8.99,
+      "price": 10.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.142292+00:00",
-      "set_number": "40468",
+      "seen_at": "2026-12-02T00:56:49.890249+00:00",
+      "set_number": "40797",
       "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
+      "url": "https://www.lego.com/en-gb/product/eeyore-40797"
      },
      {
       "currency": "GBP",
       "in_stock": true,
       "market": "uk",
-      "price": 8.99,
+      "price": 10.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.142697+00:00",
-      "set_number": "40468",
+      "seen_at": "2026-12-02T00:56:49.890509+00:00",
+      "set_number": "40797",
       "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
+      "url": "https://www.lego.com/en-gb/product/eeyore-40797"
      }
     ],
     "any_in_stock": true,
@@ -121,55 +163,13 @@
      "currency": "GBP",
      "in_stock": true,
      "market": "uk",
-     "price": 8.99,
+     "price": 10.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-30T18:06:01.142292+00:00",
-     "set_number": "40468",
+     "seen_at": "2026-12-02T00:56:49.890249+00:00",
+     "set_number": "40797",
      "source": "lego.com",
-     "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
-    },
-    "retailer_count": 1
-   },
-   "43217": {
-    "all": [
-     {
-      "currency": "GBP",
-      "in_stock": true,
-      "market": "uk",
-      "price": 49.99,
-      "retailer": "LEGO UK",
-      "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.130175+00:00",
-      "set_number": "43217",
-      "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/up-house-43217"
-     },
-     {
-      "currency": "GBP",
-      "in_stock": true,
-      "market": "uk",
-      "price": 49.99,
-      "retailer": "LEGO UK",
-      "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.130588+00:00",
-      "set_number": "43217",
-      "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/up-house-43217"
-     }
-    ],
-    "any_in_stock": true,
-    "best": {
-     "currency": "GBP",
-     "in_stock": true,
-     "market": "uk",
-     "price": 49.99,
-     "retailer": "LEGO UK",
-     "rrp": null,
-     "seen_at": "2026-11-30T18:06:01.130175+00:00",
-     "set_number": "43217",
-     "source": "lego.com",
-     "url": "https://www.lego.com/en-gb/product/up-house-43217"
+     "url": "https://www.lego.com/en-gb/product/eeyore-40797"
     },
     "retailer_count": 1
    },
@@ -182,7 +182,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.138141+00:00",
+      "seen_at": "2026-12-02T00:56:49.886858+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -194,7 +194,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.138556+00:00",
+      "seen_at": "2026-12-02T00:56:49.887126+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -208,7 +208,7 @@
      "price": 59.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-30T18:06:01.138141+00:00",
+     "seen_at": "2026-12-02T00:56:49.886858+00:00",
      "set_number": "75415",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -224,7 +224,7 @@
       "price": 109.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.141461+00:00",
+      "seen_at": "2026-12-02T00:56:49.889688+00:00",
       "set_number": "75430",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/wicket-the-ewok-75430"
@@ -236,7 +236,7 @@
       "price": 109.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.141853+00:00",
+      "seen_at": "2026-12-02T00:56:49.889952+00:00",
       "set_number": "75430",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/wicket-the-ewok-75430"
@@ -250,10 +250,52 @@
      "price": 109.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-30T18:06:01.141461+00:00",
+     "seen_at": "2026-12-02T00:56:49.889688+00:00",
      "set_number": "75430",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/wicket-the-ewok-75430"
+    },
+    "retailer_count": 1
+   },
+   "76307": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 12.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-02T00:56:49.890819+00:00",
+      "set_number": "76307",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/iron-man-mech-vs-ultron-76307"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 12.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-02T00:56:49.891082+00:00",
+      "set_number": "76307",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/iron-man-mech-vs-ultron-76307"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 12.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-12-02T00:56:49.890819+00:00",
+     "set_number": "76307",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/iron-man-mech-vs-ultron-76307"
     },
     "retailer_count": 1
    },
@@ -266,7 +308,7 @@
       "price": 17.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.140606+00:00",
+      "seen_at": "2026-12-02T00:56:49.887430+00:00",
       "set_number": "76442",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/hogwarts-castle-charms-class-76442"
@@ -278,7 +320,7 @@
       "price": 17.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.141006+00:00",
+      "seen_at": "2026-12-02T00:56:49.887704+00:00",
       "set_number": "76442",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/hogwarts-castle-charms-class-76442"
@@ -292,14 +334,14 @@
      "price": 17.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-30T18:06:01.140606+00:00",
+     "seen_at": "2026-12-02T00:56:49.887430+00:00",
      "set_number": "76442",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/hogwarts-castle-charms-class-76442"
     },
     "retailer_count": 1
    },
-   "77243": {
+   "77242": {
     "all": [
      {
       "currency": "GBP",
@@ -308,10 +350,10 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.131037+00:00",
-      "set_number": "77243",
+      "seen_at": "2026-12-02T00:56:49.885913+00:00",
+      "set_number": "77242",
       "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
+      "url": "https://www.lego.com/en-gb/product/ferrari-sf-24-f1-race-car-77242"
      },
      {
       "currency": "GBP",
@@ -320,10 +362,10 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-11-30T18:06:01.131448+00:00",
-      "set_number": "77243",
+      "seen_at": "2026-12-02T00:56:49.886182+00:00",
+      "set_number": "77242",
       "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
+      "url": "https://www.lego.com/en-gb/product/ferrari-sf-24-f1-race-car-77242"
      }
     ],
     "any_in_stock": true,
@@ -334,10 +376,52 @@
      "price": 22.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-11-30T18:06:01.131037+00:00",
-     "set_number": "77243",
+     "seen_at": "2026-12-02T00:56:49.885913+00:00",
+     "set_number": "77242",
      "source": "lego.com",
-     "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
+     "url": "https://www.lego.com/en-gb/product/ferrari-sf-24-f1-race-car-77242"
+    },
+    "retailer_count": 1
+   },
+   "77251": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 22.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-02T00:56:49.888547+00:00",
+      "set_number": "77251",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/mclaren-f1-team-mcl38-race-car-77251"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 22.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-02T00:56:49.888821+00:00",
+      "set_number": "77251",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/mclaren-f1-team-mcl38-race-car-77251"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 22.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-12-02T00:56:49.888547+00:00",
+     "set_number": "77251",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/mclaren-f1-team-mcl38-race-car-77251"
     },
     "retailer_count": 1
    }
