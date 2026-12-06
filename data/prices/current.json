@@ -1,7 +1,7 @@
 {
- "collected_at": "2026-12-05T16:31:33.123410+00:00",
+ "collected_at": "2026-12-06T16:34:56.539570+00:00",
  "markets": {
-  "uk": 11
+  "uk": 12
  },
  "prices": {
   "uk": {
@@ -14,7 +14,7 @@
       "price": 44.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.552759+00:00",
+      "seen_at": "2026-12-06T15:03:50.545303+00:00",
       "set_number": "10309",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/succulents-10309"
@@ -26,7 +26,7 @@
       "price": 44.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.552985+00:00",
+      "seen_at": "2026-12-06T15:03:50.545504+00:00",
       "set_number": "10309",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/succulents-10309"
@@ -40,7 +40,7 @@
      "price": 44.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.552759+00:00",
+     "seen_at": "2026-12-06T15:03:50.545303+00:00",
      "set_number": "10309",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/succulents-10309"
@@ -56,7 +56,7 @@
       "price": 44.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.550270+00:00",
+      "seen_at": "2026-12-06T15:03:50.541840+00:00",
       "set_number": "10370",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/poinsettia-10370"
@@ -68,7 +68,7 @@
       "price": 44.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.550536+00:00",
+      "seen_at": "2026-12-06T15:03:50.542082+00:00",
       "set_number": "10370",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/poinsettia-10370"
@@ -82,7 +82,7 @@
      "price": 44.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.550270+00:00",
+     "seen_at": "2026-12-06T15:03:50.541840+00:00",
      "set_number": "10370",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/poinsettia-10370"
@@ -98,7 +98,7 @@
       "price": 24.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.553732+00:00",
+      "seen_at": "2026-12-06T15:03:50.544444+00:00",
       "set_number": "31169",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -110,7 +110,7 @@
       "price": 24.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.553959+00:00",
+      "seen_at": "2026-12-06T15:03:50.544644+00:00",
       "set_number": "31169",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -124,7 +124,7 @@
      "price": 24.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.553732+00:00",
+     "seen_at": "2026-12-06T15:03:50.544444+00:00",
      "set_number": "31169",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -140,7 +140,7 @@
       "price": 29.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.552278+00:00",
+      "seen_at": "2026-12-06T15:03:50.543598+00:00",
       "set_number": "31378",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/space-exploration-telescope-31378"
@@ -152,7 +152,7 @@
       "price": 29.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.552505+00:00",
+      "seen_at": "2026-12-06T15:03:50.543801+00:00",
       "set_number": "31378",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/space-exploration-telescope-31378"
@@ -166,7 +166,7 @@
      "price": 29.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.552278+00:00",
+     "seen_at": "2026-12-06T15:03:50.543598+00:00",
      "set_number": "31378",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/space-exploration-telescope-31378"
@@ -182,7 +182,7 @@
       "price": 10.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.558425+00:00",
+      "seen_at": "2026-12-06T15:03:50.548126+00:00",
       "set_number": "40797",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/eeyore-40797"
@@ -194,7 +194,7 @@
       "price": 10.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.558649+00:00",
+      "seen_at": "2026-12-06T15:03:50.548328+00:00",
       "set_number": "40797",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/eeyore-40797"
@@ -208,7 +208,7 @@
      "price": 10.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.558425+00:00",
+     "seen_at": "2026-12-06T15:03:50.548126+00:00",
      "set_number": "40797",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/eeyore-40797"
@@ -224,7 +224,7 @@
       "price": 34.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.551308+00:00",
+      "seen_at": "2026-12-06T15:03:50.542746+00:00",
       "set_number": "40805",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/arcade-machine-40805"
@@ -236,7 +236,7 @@
       "price": 34.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.551536+00:00",
+      "seen_at": "2026-12-06T15:03:50.542957+00:00",
       "set_number": "40805",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/arcade-machine-40805"
@@ -250,7 +250,7 @@
      "price": 34.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.551308+00:00",
+     "seen_at": "2026-12-06T15:03:50.542746+00:00",
      "set_number": "40805",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/arcade-machine-40805"
@@ -266,7 +266,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.557448+00:00",
+      "seen_at": "2026-12-06T15:03:50.548556+00:00",
       "set_number": "75328",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/the-mandalorian-helmet-75328"
@@ -278,7 +278,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.557674+00:00",
+      "seen_at": "2026-12-06T15:03:50.548755+00:00",
       "set_number": "75328",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/the-mandalorian-helmet-75328"
@@ -292,7 +292,7 @@
      "price": 59.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.557448+00:00",
+     "seen_at": "2026-12-06T15:03:50.548556+00:00",
      "set_number": "75328",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/the-mandalorian-helmet-75328"
@@ -308,7 +308,7 @@
       "price": 559.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.559379+00:00",
+      "seen_at": "2026-12-06T15:03:50.549420+00:00",
       "set_number": "75367",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/venator-class-republic-attack-cruiser-75367"
@@ -320,7 +320,7 @@
       "price": 559.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.559603+00:00",
+      "seen_at": "2026-12-06T15:03:50.549620+00:00",
       "set_number": "75367",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/venator-class-republic-attack-cruiser-75367"
@@ -334,7 +334,7 @@
      "price": 559.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.559379+00:00",
+     "seen_at": "2026-12-06T15:03:50.549420+00:00",
      "set_number": "75367",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/venator-class-republic-attack-cruiser-75367"
@@ -350,7 +350,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.556013+00:00",
+      "seen_at": "2026-12-06T15:03:50.547261+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -362,7 +362,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.556250+00:00",
+      "seen_at": "2026-12-06T15:03:50.547462+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -376,7 +376,7 @@
      "price": 59.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.556013+00:00",
+     "seen_at": "2026-12-06T15:03:50.547261+00:00",
      "set_number": "75415",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -392,7 +392,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.554237+00:00",
+      "seen_at": "2026-12-06T15:03:50.544876+00:00",
       "set_number": "77242",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/ferrari-sf-24-f1-race-car-77242"
@@ -404,7 +404,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.554463+00:00",
+      "seen_at": "2026-12-06T15:03:50.545079+00:00",
       "set_number": "77242",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/ferrari-sf-24-f1-race-car-77242"
@@ -418,10 +418,52 @@
      "price": 22.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.554237+00:00",
+     "seen_at": "2026-12-06T15:03:50.544876+00:00",
      "set_number": "77242",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/ferrari-sf-24-f1-race-car-77242"
+    },
+    "retailer_count": 1
+   },
+   "77244": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 22.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-06T15:03:50.549853+00:00",
+      "set_number": "77244",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/mercedes-amg-f1-w15-race-car-77244"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 22.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-06T15:03:50.550054+00:00",
+      "set_number": "77244",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/mercedes-amg-f1-w15-race-car-77244"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 22.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-12-06T15:03:50.549853+00:00",
+     "set_number": "77244",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/mercedes-amg-f1-w15-race-car-77244"
     },
     "retailer_count": 1
    },
@@ -434,7 +476,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.557930+00:00",
+      "seen_at": "2026-12-06T15:03:50.548994+00:00",
       "set_number": "77246",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
@@ -446,7 +488,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-05T15:03:46.558170+00:00",
+      "seen_at": "2026-12-06T15:03:50.549195+00:00",
       "set_number": "77246",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
@@ -460,7 +502,7 @@
      "price": 22.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-05T15:03:46.557930+00:00",
+     "seen_at": "2026-12-06T15:03:50.548994+00:00",
      "set_number": "77246",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
