@@ -1,11 +1,11 @@
 {
- "collected_at": "2026-12-17T13:43:23.567835+00:00",
+ "collected_at": "2026-12-18T13:24:36.089777+00:00",
  "markets": {
   "uk": 9
  },
  "prices": {
   "uk": {
-   "40179": {
+   "10353": {
     "all": [
      {
       "currency": "GBP",
@@ -14,10 +14,10 @@
       "price": 69.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.345664+00:00",
-      "set_number": "40179",
+      "seen_at": "2026-12-18T11:53:40.976528+00:00",
+      "set_number": "10353",
       "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/mosaic-maker-40179"
+      "url": "https://www.lego.com/en-gb/product/williams-racing-fw14b-nigel-mansell-10353"
      },
      {
       "currency": "GBP",
@@ -26,10 +26,10 @@
       "price": 69.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.346048+00:00",
-      "set_number": "40179",
+      "seen_at": "2026-12-18T11:53:40.976839+00:00",
+      "set_number": "10353",
       "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/mosaic-maker-40179"
+      "url": "https://www.lego.com/en-gb/product/williams-racing-fw14b-nigel-mansell-10353"
      }
     ],
     "any_in_stock": true,
@@ -40,10 +40,10 @@
      "price": 69.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-17T12:14:38.345664+00:00",
-     "set_number": "40179",
+     "seen_at": "2026-12-18T11:53:40.976528+00:00",
+     "set_number": "10353",
      "source": "lego.com",
-     "url": "https://www.lego.com/en-gb/product/mosaic-maker-40179"
+     "url": "https://www.lego.com/en-gb/product/williams-racing-fw14b-nigel-mansell-10353"
     },
     "retailer_count": 1
    },
@@ -56,7 +56,7 @@
       "price": 8.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.332988+00:00",
+      "seen_at": "2026-12-18T11:53:40.965832+00:00",
       "set_number": "40468",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
@@ -68,7 +68,7 @@
       "price": 8.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.333382+00:00",
+      "seen_at": "2026-12-18T11:53:40.966147+00:00",
       "set_number": "40468",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
@@ -82,7 +82,7 @@
      "price": 8.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-17T12:14:38.332988+00:00",
+     "seen_at": "2026-12-18T11:53:40.965832+00:00",
      "set_number": "40468",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
@@ -98,7 +98,7 @@
       "price": 34.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.347350+00:00",
+      "seen_at": "2026-12-18T11:53:40.974558+00:00",
       "set_number": "40708",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/mini-disney-ariels-castle-40708"
@@ -110,7 +110,7 @@
       "price": 34.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.347745+00:00",
+      "seen_at": "2026-12-18T11:53:40.974868+00:00",
       "set_number": "40708",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/mini-disney-ariels-castle-40708"
@@ -124,7 +124,7 @@
      "price": 34.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-17T12:14:38.347350+00:00",
+     "seen_at": "2026-12-18T11:53:40.974558+00:00",
      "set_number": "40708",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/mini-disney-ariels-castle-40708"
@@ -140,7 +140,7 @@
       "price": 10.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.346516+00:00",
+      "seen_at": "2026-12-18T11:53:40.977194+00:00",
       "set_number": "40797",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/eeyore-40797"
@@ -152,7 +152,7 @@
       "price": 10.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.346900+00:00",
+      "seen_at": "2026-12-18T11:53:40.977516+00:00",
       "set_number": "40797",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/eeyore-40797"
@@ -166,7 +166,7 @@
      "price": 10.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-17T12:14:38.346516+00:00",
+     "seen_at": "2026-12-18T11:53:40.977194+00:00",
      "set_number": "40797",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/eeyore-40797"
@@ -182,7 +182,7 @@
       "price": 79.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.332052+00:00",
+      "seen_at": "2026-12-18T11:53:40.965063+00:00",
       "set_number": "42674",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/comic-book-and-game-store-42674"
@@ -194,7 +194,7 @@
       "price": 79.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.332512+00:00",
+      "seen_at": "2026-12-18T11:53:40.965446+00:00",
       "set_number": "42674",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/comic-book-and-game-store-42674"
@@ -208,52 +208,10 @@
      "price": 79.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-17T12:14:38.332052+00:00",
+     "seen_at": "2026-12-18T11:53:40.965063+00:00",
      "set_number": "42674",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/comic-book-and-game-store-42674"
-    },
-    "retailer_count": 1
-   },
-   "75367": {
-    "all": [
-     {
-      "currency": "GBP",
-      "in_stock": true,
-      "market": "uk",
-      "price": 559.99,
-      "retailer": "LEGO UK",
-      "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.349092+00:00",
-      "set_number": "75367",
-      "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/venator-class-republic-attack-cruiser-75367"
-     },
-     {
-      "currency": "GBP",
-      "in_stock": true,
-      "market": "uk",
-      "price": 559.99,
-      "retailer": "LEGO UK",
-      "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.349550+00:00",
-      "set_number": "75367",
-      "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/venator-class-republic-attack-cruiser-75367"
-     }
-    ],
-    "any_in_stock": true,
-    "best": {
-     "currency": "GBP",
-     "in_stock": true,
-     "market": "uk",
-     "price": 559.99,
-     "retailer": "LEGO UK",
-     "rrp": null,
-     "seen_at": "2026-12-17T12:14:38.349092+00:00",
-     "set_number": "75367",
-     "source": "lego.com",
-     "url": "https://www.lego.com/en-gb/product/venator-class-republic-attack-cruiser-75367"
     },
     "retailer_count": 1
    },
@@ -266,7 +224,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.335532+00:00",
+      "seen_at": "2026-12-18T11:53:40.967176+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -278,7 +236,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.335925+00:00",
+      "seen_at": "2026-12-18T11:53:40.967495+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -292,10 +250,52 @@
      "price": 59.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-17T12:14:38.335532+00:00",
+     "seen_at": "2026-12-18T11:53:40.967176+00:00",
      "set_number": "75415",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
+    },
+    "retailer_count": 1
+   },
+   "77243": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 22.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-18T11:53:40.978555+00:00",
+      "set_number": "77243",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 22.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-18T11:53:40.978869+00:00",
+      "set_number": "77243",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 22.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-12-18T11:53:40.978555+00:00",
+     "set_number": "77243",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
     },
     "retailer_count": 1
    },
@@ -308,7 +308,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.343153+00:00",
+      "seen_at": "2026-12-18T11:53:40.973873+00:00",
       "set_number": "77246",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
@@ -320,7 +320,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.343554+00:00",
+      "seen_at": "2026-12-18T11:53:40.974184+00:00",
       "set_number": "77246",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
@@ -334,7 +334,7 @@
      "price": 22.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-17T12:14:38.343153+00:00",
+     "seen_at": "2026-12-18T11:53:40.973873+00:00",
      "set_number": "77246",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
@@ -350,7 +350,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.338020+00:00",
+      "seen_at": "2026-12-18T11:53:40.969159+00:00",
       "set_number": "77251",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/mclaren-f1-team-mcl38-race-car-77251"
@@ -362,7 +362,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-17T12:14:38.338404+00:00",
+      "seen_at": "2026-12-18T11:53:40.969486+00:00",
       "set_number": "77251",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/mclaren-f1-team-mcl38-race-car-77251"
@@ -376,7 +376,7 @@
      "price": 22.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-17T12:14:38.338020+00:00",
+     "seen_at": "2026-12-18T11:53:40.969159+00:00",
      "set_number": "77251",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/mclaren-f1-team-mcl38-race-car-77251"
