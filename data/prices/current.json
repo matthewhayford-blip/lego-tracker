@@ -1,7 +1,7 @@
 {
- "collected_at": "2026-12-21T15:31:06.020005+00:00",
+ "collected_at": "2026-12-22T14:52:09.403327+00:00",
  "markets": {
-  "uk": 9
+  "uk": 10
  },
  "prices": {
   "uk": {
@@ -14,7 +14,7 @@
       "price": 24.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.900938+00:00",
+      "seen_at": "2026-12-22T13:21:02.641768+00:00",
       "set_number": "31169",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -26,7 +26,7 @@
       "price": 24.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.901204+00:00",
+      "seen_at": "2026-12-22T13:21:02.641954+00:00",
       "set_number": "31169",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
@@ -40,10 +40,52 @@
      "price": 24.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-21T14:00:08.900938+00:00",
+     "seen_at": "2026-12-22T13:21:02.641768+00:00",
      "set_number": "31169",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/typewriter-with-flowers-31169"
+    },
+    "retailer_count": 1
+   },
+   "40179": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 69.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-22T13:21:02.644670+00:00",
+      "set_number": "40179",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/mosaic-maker-40179"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 69.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-22T13:21:02.644865+00:00",
+      "set_number": "40179",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/mosaic-maker-40179"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 69.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-12-22T13:21:02.644670+00:00",
+     "set_number": "40179",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/mosaic-maker-40179"
     },
     "retailer_count": 1
    },
@@ -56,7 +98,7 @@
       "price": 8.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.897595+00:00",
+      "seen_at": "2026-12-22T13:21:02.639539+00:00",
       "set_number": "40468",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
@@ -68,7 +110,7 @@
       "price": 8.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.897862+00:00",
+      "seen_at": "2026-12-22T13:21:02.639789+00:00",
       "set_number": "40468",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
@@ -82,7 +124,7 @@
      "price": 8.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-21T14:00:08.897595+00:00",
+     "seen_at": "2026-12-22T13:21:02.639539+00:00",
      "set_number": "40468",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/yellow-taxi-40468"
@@ -98,7 +140,7 @@
       "price": 10.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.907506+00:00",
+      "seen_at": "2026-12-22T13:21:02.646430+00:00",
       "set_number": "40797",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/eeyore-40797"
@@ -110,7 +152,7 @@
       "price": 10.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.907758+00:00",
+      "seen_at": "2026-12-22T13:21:02.646617+00:00",
       "set_number": "40797",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/eeyore-40797"
@@ -124,94 +166,10 @@
      "price": 10.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-21T14:00:08.907506+00:00",
+     "seen_at": "2026-12-22T13:21:02.646430+00:00",
      "set_number": "40797",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/eeyore-40797"
-    },
-    "retailer_count": 1
-   },
-   "42674": {
-    "all": [
-     {
-      "currency": "GBP",
-      "in_stock": true,
-      "market": "uk",
-      "price": 79.99,
-      "retailer": "LEGO UK",
-      "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.896921+00:00",
-      "set_number": "42674",
-      "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/comic-book-and-game-store-42674"
-     },
-     {
-      "currency": "GBP",
-      "in_stock": true,
-      "market": "uk",
-      "price": 79.99,
-      "retailer": "LEGO UK",
-      "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.897264+00:00",
-      "set_number": "42674",
-      "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/comic-book-and-game-store-42674"
-     }
-    ],
-    "any_in_stock": true,
-    "best": {
-     "currency": "GBP",
-     "in_stock": true,
-     "market": "uk",
-     "price": 79.99,
-     "retailer": "LEGO UK",
-     "rrp": null,
-     "seen_at": "2026-12-21T14:00:08.896921+00:00",
-     "set_number": "42674",
-     "source": "lego.com",
-     "url": "https://www.lego.com/en-gb/product/comic-book-and-game-store-42674"
-    },
-    "retailer_count": 1
-   },
-   "72045": {
-    "all": [
-     {
-      "currency": "GBP",
-      "in_stock": true,
-      "market": "uk",
-      "price": 17.99,
-      "retailer": "LEGO UK",
-      "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.908596+00:00",
-      "set_number": "72045",
-      "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/mario-kart-shy-guy-p-wing-72045"
-     },
-     {
-      "currency": "GBP",
-      "in_stock": true,
-      "market": "uk",
-      "price": 17.99,
-      "retailer": "LEGO UK",
-      "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.908852+00:00",
-      "set_number": "72045",
-      "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/mario-kart-shy-guy-p-wing-72045"
-     }
-    ],
-    "any_in_stock": true,
-    "best": {
-     "currency": "GBP",
-     "in_stock": true,
-     "market": "uk",
-     "price": 17.99,
-     "retailer": "LEGO UK",
-     "rrp": null,
-     "seen_at": "2026-12-21T14:00:08.908596+00:00",
-     "set_number": "72045",
-     "source": "lego.com",
-     "url": "https://www.lego.com/en-gb/product/mario-kart-shy-guy-p-wing-72045"
     },
     "retailer_count": 1
    },
@@ -224,7 +182,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.904235+00:00",
+      "seen_at": "2026-12-22T13:21:02.645539+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -236,7 +194,7 @@
       "price": 59.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.904497+00:00",
+      "seen_at": "2026-12-22T13:21:02.645725+00:00",
       "set_number": "75415",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
@@ -250,10 +208,94 @@
      "price": 59.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-21T14:00:08.904235+00:00",
+     "seen_at": "2026-12-22T13:21:02.645539+00:00",
      "set_number": "75415",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/kylo-ren-helmet-75415"
+    },
+    "retailer_count": 1
+   },
+   "75636": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 24.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-22T13:21:02.648097+00:00",
+      "set_number": "75636",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/windmill-village-hut-75636"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 24.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-22T13:21:02.648283+00:00",
+      "set_number": "75636",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/windmill-village-hut-75636"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 24.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-12-22T13:21:02.648097+00:00",
+     "set_number": "75636",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/windmill-village-hut-75636"
+    },
+    "retailer_count": 1
+   },
+   "76784": {
+    "all": [
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 19.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-22T13:21:02.640915+00:00",
+      "set_number": "76784",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/black-dahlia-flower-76784"
+     },
+     {
+      "currency": "GBP",
+      "in_stock": true,
+      "market": "uk",
+      "price": 19.99,
+      "retailer": "LEGO UK",
+      "rrp": null,
+      "seen_at": "2026-12-22T13:21:02.641105+00:00",
+      "set_number": "76784",
+      "source": "lego.com",
+      "url": "https://www.lego.com/en-gb/product/black-dahlia-flower-76784"
+     }
+    ],
+    "any_in_stock": true,
+    "best": {
+     "currency": "GBP",
+     "in_stock": true,
+     "market": "uk",
+     "price": 19.99,
+     "retailer": "LEGO UK",
+     "rrp": null,
+     "seen_at": "2026-12-22T13:21:02.640915+00:00",
+     "set_number": "76784",
+     "source": "lego.com",
+     "url": "https://www.lego.com/en-gb/product/black-dahlia-flower-76784"
     },
     "retailer_count": 1
    },
@@ -266,7 +308,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.898737+00:00",
+      "seen_at": "2026-12-22T13:21:02.640044+00:00",
       "set_number": "77243",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
@@ -278,7 +320,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.898997+00:00",
+      "seen_at": "2026-12-22T13:21:02.640236+00:00",
       "set_number": "77243",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
@@ -292,14 +334,14 @@
      "price": 22.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-21T14:00:08.898737+00:00",
+     "seen_at": "2026-12-22T13:21:02.640044+00:00",
      "set_number": "77243",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/oracle-red-bull-racing-rb20-f1-race-car-77243"
     },
     "retailer_count": 1
    },
-   "77246": {
+   "77245": {
     "all": [
      {
       "currency": "GBP",
@@ -308,10 +350,10 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.906419+00:00",
-      "set_number": "77246",
+      "seen_at": "2026-12-22T13:21:02.645989+00:00",
+      "set_number": "77245",
       "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
+      "url": "https://www.lego.com/en-gb/product/aston-martin-aramco-f1-amr24-race-car-77245"
      },
      {
       "currency": "GBP",
@@ -320,10 +362,10 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.906673+00:00",
-      "set_number": "77246",
+      "seen_at": "2026-12-22T13:21:02.646174+00:00",
+      "set_number": "77245",
       "source": "lego.com",
-      "url": "https://www.lego.com/en-gb/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
+      "url": "https://www.lego.com/en-gb/product/aston-martin-aramco-f1-amr24-race-car-77245"
      }
     ],
     "any_in_stock": true,
@@ -334,10 +376,10 @@
      "price": 22.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-21T14:00:08.906419+00:00",
-     "set_number": "77246",
+     "seen_at": "2026-12-22T13:21:02.645989+00:00",
+     "set_number": "77245",
      "source": "lego.com",
-     "url": "https://www.lego.com/en-gb/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
+     "url": "https://www.lego.com/en-gb/product/aston-martin-aramco-f1-amr24-race-car-77245"
     },
     "retailer_count": 1
    },
@@ -350,7 +392,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.902037+00:00",
+      "seen_at": "2026-12-22T13:21:02.642605+00:00",
       "set_number": "77251",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/mclaren-f1-team-mcl38-race-car-77251"
@@ -362,7 +404,7 @@
       "price": 22.99,
       "retailer": "LEGO UK",
       "rrp": null,
-      "seen_at": "2026-12-21T14:00:08.902302+00:00",
+      "seen_at": "2026-12-22T13:21:02.642798+00:00",
       "set_number": "77251",
       "source": "lego.com",
       "url": "https://www.lego.com/en-gb/product/mclaren-f1-team-mcl38-race-car-77251"
@@ -376,7 +418,7 @@
      "price": 22.99,
      "retailer": "LEGO UK",
      "rrp": null,
-     "seen_at": "2026-12-21T14:00:08.902037+00:00",
+     "seen_at": "2026-12-22T13:21:02.642605+00:00",
      "set_number": "77251",
      "source": "lego.com",
      "url": "https://www.lego.com/en-gb/product/mclaren-f1-team-mcl38-race-car-77251"
